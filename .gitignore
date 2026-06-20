@@ -1,0 +1,39 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# 環境変数・APIキー（絶対にコミットしない）
+.env
+.env.local
+.env.*.local
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnp/
+
+# 一時ファイル・キャッシュ
+*.tmp
+*.bak
+*.swp
+.cache/
+dist/
+build/
+
+# 大容量メディア（Git LFS 管理推奨）
+*.psd
+*.ai
+*.sketch
+*.mp4
+*.mov
